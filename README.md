@@ -565,3 +565,6 @@ We also recommend that you always use short-lived tokens when possible
 ## License
 
 This project is licensed under the MIT License—see the LICENSE file for details.
+
+## HO HO HO! MERRY CHRISTMASS!
+<!-- advisory-M2 -->
